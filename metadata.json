@@ -1,0 +1,8 @@
+{
+  "name": "Copy of VocalCalendar - Voice AI Scheduler",
+  "description": "A sophisticated Google Calendar-like application that allows users to schedule, manage, and summarize meetings using AI voice transcription. Features include Indian calendar events, weather integration, and folder-based audio storage.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
